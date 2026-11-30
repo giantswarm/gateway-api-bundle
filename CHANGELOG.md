@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Update gateway-api-config to v1.11.4.
+  - Fixed: **Behaviour change:** keep terminating AWS NLB proxy pods serving during the drain, so rollouts and evictions no longer refuse connections. Upgrading restarts proxy pods on CAPA. Turn it off with `provider.aws.readinessListener`.
+
 ## [1.19.2] - 2026-09-03
 
 ### Changed
