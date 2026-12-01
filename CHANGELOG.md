@@ -7,10 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.19.3] - 2026-11-30
+
 ### Changed
 
-- Update gateway-api-config to v1.11.4.
+- Update gateway-api-config to v1.11.5.
   - Fixed: **Behaviour change:** keep terminating AWS NLB proxy pods serving during the drain, so rollouts and evictions no longer refuse connections. Upgrading restarts proxy pods on CAPA. Turn it off with `provider.aws.readinessListener`.
+  - Changed: On AWS NLB, replace all proxy pods at once and start new proxy pods next to the ones they replace, so proxies that break during an Envoy Gateway upgrade are replaced without waiting for the NLB. Upgrading restarts proxy pods on CAPA.
 
 ## [1.19.2] - 2026-09-03
 
@@ -369,7 +372,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Add envoy-gateway v0.2.0
 - Add gateway-api-config v0.1.0
 
-[Unreleased]: https://github.com/giantswarm/gateway-api-bundle/compare/v1.19.2...HEAD
+[Unreleased]: https://github.com/giantswarm/gateway-api-bundle/compare/v1.19.3...HEAD
+[1.19.3]: https://github.com/giantswarm/gateway-api-bundle/compare/v1.19.2...v1.19.3
 [1.19.2]: https://github.com/giantswarm/gateway-api-bundle/compare/v1.19.1...v1.19.2
 [1.19.1]: https://github.com/giantswarm/gateway-api-bundle/compare/v1.19.0...v1.19.1
 [1.19.0]: https://github.com/giantswarm/gateway-api-bundle/compare/v1.19.0-rc.1...v1.19.0
