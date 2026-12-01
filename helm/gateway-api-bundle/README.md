@@ -41,7 +41,7 @@ Gateway API bundle
 | apps.gatewayApiConfig.dependsOn[0] | string | `"envoy-gateway"` |  |
 | apps.gatewayApiConfig.enabled | bool | `true` |  |
 | apps.gatewayApiConfig.namespace | string | `"envoy-gateway-system"` |  |
-| apps.gatewayApiConfig.version | string | `"1.13.1"` |  |
+| apps.gatewayApiConfig.version | string | `"1.13.2"` |  |
 | apps.gatewayApiConfig.userConfig | object | `{}` |  |
 | apps.gatewayApiConfig.extraConfigs | list | `[]` |  |
 | apps.gatewayApiStateMetrics.appName | string | `"gateway-api-state-metrics"` |  |
