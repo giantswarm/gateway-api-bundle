@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Add architecture documentation with diagrams of the installation method and the default gateway.
+
 ## [2.3.0-rc.1] - 2026-11-30
 
 ### Added
