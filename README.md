@@ -9,6 +9,8 @@ Here, we define the gateway-api-bundle chart with its templates and default conf
 
 **What is this app?**
 
+It installs the Giant Swarm Gateway API offering (Gateway API CRDs, Envoy Gateway and a default gateway) into a workload cluster. See [docs/architecture.md](docs/architecture.md).
+
 **Why did we add it?**
 
 **Who can use it?**
