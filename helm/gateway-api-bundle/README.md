@@ -32,7 +32,7 @@ Gateway API bundle
 | apps.envoyGateway.dependsOn[0] | string | `"gateway-api-crds"` |  |
 | apps.envoyGateway.enabled | bool | `true` |  |
 | apps.envoyGateway.namespace | string | `"envoy-gateway-system"` |  |
-| apps.envoyGateway.version | string | `"1.10.5"` |  |
+| apps.envoyGateway.version | string | `"1.11.0"` |  |
 | apps.envoyGateway.userConfig | object | `{}` |  |
 | apps.envoyGateway.extraConfigs | list | `[]` |  |
 | apps.gatewayApiConfig.appName | string | `"gateway-api-config"` |  |
