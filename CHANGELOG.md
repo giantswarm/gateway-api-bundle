@@ -13,6 +13,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Add architecture documentation with diagrams of the installation method and the default gateway.
 
+### Changed
+
+- chore(deps): update dependency giantswarm/envoy-gateway-app to [v1.11.0](https://github.com/giantswarm/envoy-gateway-app/releases/tag/v1.11.0) (#309)
+  - Changed: Envoy Gateway [v1.10.0](https://gateway.envoyproxy.io/news/releases/notes/v1.10.0) and Envoy Proxy `distroless-v1.40.2`. See the upstream release notes for breaking changes.
+  - Fixed: The API server can reach the topology injector webhook, which delayed scheduling of every proxy pod by 10s.
+- chore(deps): update dependency giantswarm/gateway-api-config-app to [v1.13.2](https://github.com/giantswarm/gateway-api-config-app/releases/tag/v1.13.2) (#305)
+  - Changed: **Behaviour change:** the values schema is strict, unknown keys are rejected.
+  - Changed: **Behaviour change:** graceful shutdown timers are set on Azure. Upgrading restarts all proxy pods on Azure.
+  - Fixed: **Behaviour change:** terminating AWS NLB proxy pods keep serving during the drain. Upgrading restarts proxy pods on CAPA.
+  - Fixed: Gateways whose GatewayClass sets its own `envoyDeployment.patch` reconcile again.
+  - Fixed: Chart-managed ListenerSets get the `giantswarm.io/external-dns: managed` annotation, so their routes get DNS records.
+
 ## [2.3.0-rc.1] - 2026-11-30
 
 ### Added
