@@ -59,7 +59,7 @@ Gateway API bundle
 | apps.cloudwatchExporter.catalog | string | `"giantswarm"` |  |
 | apps.cloudwatchExporter.enabled | bool | `false` |  |
 | apps.cloudwatchExporter.namespace | string | `"envoy-gateway-system"` |  |
-| apps.cloudwatchExporter.version | string | `"0.1.4"` |  |
+| apps.cloudwatchExporter.version | string | `"0.1.5"` |  |
 | apps.cloudwatchExporter.userConfig.configMap.values.clusterID | string | `"{{ .Values.clusterID }}"` |  |
 | apps.cloudwatchExporter.userConfig.configMap.values.region | string | `"{{ include \"aws.region\" . }}"` |  |
 | apps.cloudwatchExporter.userConfig.configMap.values.serviceAccount.create | bool | `true` |  |
